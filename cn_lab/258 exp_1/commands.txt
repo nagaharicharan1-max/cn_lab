@@ -1,5 +1,4 @@
 CN LAB EXPERIMENT 1 - IMPORTANT NETWORKING COMMANDS AND THEIR USES
-Performed by: D.Karthikeya Reddy
 
 1. ipconfig
 Purpose: Displays basic IP configuration.
